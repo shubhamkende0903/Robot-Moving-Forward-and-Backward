@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main() {
+    printf("Robot Moving Forward\n");
+    printf("Robot Moving Backward\n");
+    return 0;
+}
